@@ -148,4 +148,18 @@ fi
 
 info "Release $TAG created/updated successfully."
 
+# Update requirements.txt with the pip install command for this release
+info "Updating requirements.txt with GitHub release install command"
+GITHUB_URL="https://github.com/${REPO}.git@${TAG}#egg=${PACKAGE_NAME}"
+cat > requirements.txt << EOF
+# Example of installing the released package directly from the GitHub tag
+# Replace ${TAG} with the tag created from release.yaml (prefix + version)
+# Either install directly:
+#   pip install git+${GITHUB_URL}
+# Or via this requirements file:
+git+${GITHUB_URL}
+EOF
+
+info "requirements.txt updated with: git+${GITHUB_URL}"
+
 
