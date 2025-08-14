@@ -16,7 +16,7 @@ version: auto
 tag_prefix: v
 
 # Target branch for tagging (used as a sanity check only)
-target_branch: main
+target_branch: master
 
 # Relative path to a file to use as the release notes/body.
 # If missing, the script will fall back to README.md
