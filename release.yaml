@@ -1,0 +1,28 @@
+# Configuration for creating a GitHub release of the clify package
+# Keep keys simple (top-level only) so the PowerShell parser can read them easily.
+
+# GitHub repository in the form "owner/repo"
+repo: ltanedo/clify-py
+
+# Python package name
+package_name: clify
+
+# How to determine the version for the tag/release.
+# Set to "auto" to read from setup.py (version="X.Y.Z").
+# Or set explicitly, e.g. "1.0.0".
+version: auto
+
+# Prefix used for the git tag (e.g., v1.0.0)
+tag_prefix: v
+
+# Target branch for tagging (used as a sanity check only)
+target_branch: main
+
+# Relative path to a file to use as the release notes/body.
+# If missing, the script will fall back to README.md
+release_notes_file: README.md
+
+# GitHub release flags
+draft: false
+prerelease: false
+
